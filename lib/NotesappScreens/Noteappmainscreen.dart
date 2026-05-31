@@ -47,12 +47,12 @@ class _NoteappmainscreenState extends State<Noteappmainscreen> {
 
                       SizedBox(width: 80),
                       CircleAvatar(
-                        backgroundImage: AssetImage('Photos/pic8.png'),
+                        backgroundImage: AssetImage('images/pic8.png'),
                         radius: 25,
                       ),
                       SizedBox(width: 10),
                       CircleAvatar(
-                        backgroundImage: AssetImage('Photos/pic4.png'),
+                        backgroundImage: AssetImage('images/pic4.png'),
                         radius: 25,
                       ),
                     ],
@@ -135,7 +135,7 @@ class _NoteappmainscreenState extends State<Noteappmainscreen> {
                       height: 140,
                       width: 140,
 
-                      child: Image.asset('Photos/pic9.png', fit: BoxFit.cover),
+                      child: Image.asset('images/pic9.png', fit: BoxFit.cover),
                     ),
                   ],
                 ),
